@@ -337,12 +337,92 @@ Il ne reste plus qu’à cliquer à l’emplacement du point voulu.
 Le formulaire de l’objet s’ouvre, il faut remplir les attributs selon
 le type de détail que l’on a créé (réservoirs, sources etc..).
 
+Création des points de télégestion
+---------------------------------
+
+Pour créer de nouveaux points de télégestion (chambres, epissures, etc.), il faut sélectionner la couche « Points de télégestion »
+qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition
+
+.. image:: img/icon_edit.png
+
+et utiliser le bouton «ajouter une entité»
+
+.. image:: img/icon_create_point.png
+
+Dessiner ensuite le point et faites un clic droit pour la valider
+
+Le formulaire du point de télégestion s’ouvre.
+
+.. image:: img/cable_point_form.png
+
+Il est recommandé de remplir au minimum les champs suivants:
+
+* Onglet Général
+    * Statut
+    * Fonction
+    * Type
+    * Année
+    * Précision
+    * Propriétaire
+    * Exploitant
+
+Création des câbles de télégestion
+---------------------------------
+
+Pour créer de nouveaux câbles de télégestion, il faut sélectionner la couche « Câbles de télégestion »
+qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition
+
+.. image:: img/icon_edit.png
+
+et utiliser le bouton «ajouter une entité»
+
+.. image:: img/icon_create_line.png
+
+Dessiner ensuite le câble et faites un clic droit pour la valider
+une fois tous les points de passages créés.
+
+Le formulaire du câble s’ouvre.
+
+.. image:: img/cable_form.png
+
+Il est recommandé de remplir au minimum les champs suivants:
+
+* Onglet Général
+    * Statut
+    * Fonction
+    * Type
+    * Année
+    * Précision
+    * Propriétaire
+    * Exploitant
 
 Création des tubes de protection
 ---------------------------------
 
+Les tubes de protection peuvent être saisis autant pour les protection de câbles de communication que pour les conduites d'eau potable.
 
-Création des cable de contrôles
----------------------------------
+Pour créer de nouveaux tubes de protection, il faut sélectionner la couche « Tubes de protection »
+qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition
 
+.. image:: img/icon_edit.png
 
+et utiliser le bouton «ajouter une entité»
+
+.. image:: img/icon_create_line.png
+
+Dessiner ensuite le tube de protection et faites un clic droit pour la valider
+une fois tous les points de passages créés.
+
+Le formulaire du tube de protection s’ouvre.
+
+.. image:: img/protection_tube_form.png
+
+Il est recommandé de remplir au minimum les champs suivants:
+
+* Onglet Général
+    * Statut
+    * Année
+    * Matériau
+    * Précision
+    * Propriétaire
+    * Exploitant
