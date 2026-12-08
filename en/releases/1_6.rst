@@ -8,18 +8,26 @@ Here you can find information about the future 1.6.0 release of TEKSI qwat
 Main features
 ----------------
 
-- xxx
+- `Updated project file for layers Protection tube and distant control cables <../user-guide/create.html#creation-des-tubes-de-protection>`__
+
+.. image:: ../user-guide/img/protection_tube_form.png
+
+.. image:: ../user-guide/img/cable_form.png
+
+.. image:: ../user-guide/img/cable_point_form.png
 
 Documentation
 --------------
 
 - New Release chapter added
-- Chapter Protection tubes and distant control cables added in Object creation chapter (needs to be updated)
+- `Chapters Protection tubes and distant control cables added in Object creation chapter <../user-guide/create.html#creation-des-tubes-de-protection>`__
+
+
 
 Bug fixes and performance improvements
 -----------------------------------------
 
- - xxx
+ - none
  
  
 Adaptions to project file
@@ -27,14 +35,14 @@ Adaptions to project file
 
 The following new views have been integrated in this release:
 
-- xxx
+- none
 
 
 
 CI improvements
 ---------------
  
-- xxx
+- none
 
 
 For technical details see Release pages resp. closed pull requests (docs):
