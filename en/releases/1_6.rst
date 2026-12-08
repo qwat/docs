@@ -10,11 +10,11 @@ Main features
 
 - `Updated project file for layers Protection tube and distant control cables <../user-guide/create.html#creation-des-tubes-de-protection>`__
 
-.. image:: ..en/user-guide/img/protection_tube_form.png
+.. image:: /img/protection_tube_form.png
 
-.. image:: ../user-guide/img/cable_form.png
+.. image:: /img/cable_form.png
 
-.. image:: ../user-guide/img/cable_point_form.png
+.. image:: /img/cable_point_form.png
 
 Documentation
 --------------
