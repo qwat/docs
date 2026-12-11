@@ -338,7 +338,7 @@ Le formulaire de l’objet s’ouvre, il faut remplir les attributs selon
 le type de détail que l’on a créé (réservoirs, sources etc..).
 
 Création des points de télégestion
----------------------------------
+----------------------------------
 
 Pour créer de nouveaux points de télégestion (chambres, epissures, etc.), il faut sélectionner la couche « Points de télégestion »
 qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition
