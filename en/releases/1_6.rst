@@ -33,10 +33,15 @@ Bug fixes and performance improvements
 Adaptions to project file
 ----------------------------------------
 
+ - Improve folder, owner and operator fields in cable_point, cable and protection tube forms
+ - Add missing aliases (pressure_zones, limites de communes, etc.)
+ - Fix Schematic theme "Impression 5000" (did not show any pipe)
+ - Fix forms
+ - Fix wrong attribute "Type" to "fk_document_type" in document table
+
 The following new views have been integrated in this release:
 
-- none
-
+ - none
 
 
 CI improvements
