@@ -10,5 +10,5 @@ and download links.
 .. toctree::
    :maxdepth: 3
 
-   1_6 Tech Preview Release
-   1_5 Major Release
+   1_6
+   1_5
