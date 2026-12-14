@@ -51,6 +51,7 @@ CI improvements
 
 
 For technical details see Release pages resp. closed pull requests (docs):
-https://github.com/qwat/QWAT/releases/tag/1.6.0
-https://github.com/qwat/qwat-data-model/releases/tag/1.6.0
-https://github.com/qwat/docs/pulls?q=is%3Apr+is%3Aclosed
+
+ - https://github.com/qwat/QWAT/releases/tag/1.6.0
+ - https://github.com/qwat/qwat-data-model/releases/tag/1.6.0
+ - https://github.com/qwat/docs/pulls?q=is%3Apr+is%3Aclosed
