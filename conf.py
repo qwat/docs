@@ -47,7 +47,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'QWAT'
-copyright = '2018, QWAT team'
+copyright = '2026, QWAT team'
 author = 'QWAT team'
 
 # The version info for the project you're documenting, acts as replacement for
