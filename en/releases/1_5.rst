@@ -1,6 +1,6 @@
 .. _1_5:
 
-1.5.0 Major Release
+1.5.0 Minor Release
 ===================
 
 Here you can find information about the future 1.5.0 release of TEKSI qwat
