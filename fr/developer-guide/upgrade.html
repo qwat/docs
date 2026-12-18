@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>6.4. Mettre à jour la base de données &mdash; Documentation QWAT 1.0</title>
+  <title>Mettre à jour la base de données &mdash; Documentation QWAT 1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
 
@@ -20,8 +20,8 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Recherche" href="../search.html" />
-    <link rel="next" title="7. Projet démo et données" href="../demo-guide/index.html" />
-    <link rel="prev" title="6.2. Personnaliser le modèle de données local" href="local_customizations.html" /> 
+    <link rel="next" title="Projet démo et données" href="../demo-guide/index.html" />
+    <link rel="prev" title="Personnaliser le modèle de données local" href="local_customizations.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -44,28 +44,28 @@
 </div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="../features-guide/index.html">1. QWAT / Module TEKSI eau potable</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../installation-guide/index.html">2. Guide d’installation QWAT</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../user-guide/index.html">3. QWAT Guide de l’utilisateur</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../admin-guide/index.html">4. Guide Administrateur</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/index.html">5. Guide du contributeur</a></li>
-<li class="toctree-l1 current"><a class="reference internal" href="index.html">6. Guide du développeur</a><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="qwat_dev.html">6.1. QWAT Development Overview</a></li>
-<li class="toctree-l2"><a class="reference internal" href="local_customizations.html">6.2. Personnaliser le modèle de données local</a></li>
-<li class="toctree-l2"><a class="reference internal" href="local_customizations.html#create-an-extension">6.3. Create an extension</a></li>
-<li class="toctree-l2 current"><a class="current reference internal" href="#">6.4. Mettre à jour la base de données</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#create-a-new-upgrade-delta">6.4.1. Créer un delta de mise à jour</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#migrate-an-existing-database">6.4.2. Migrer une base de donnée existante</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#the-way-it-works">6.4.3. Fonctionnement</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../features-guide/index.html">QWAT / Module TEKSI eau potable</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation-guide/index.html">Guide d’installation QWAT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../user-guide/index.html">QWAT Guide de l’utilisateur</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../admin-guide/index.html">Guide Administrateur</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/index.html">Guide du contributeur</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Guide du développeur</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="qwat_dev.html">QWAT Development Overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="local_customizations.html">Personnaliser le modèle de données local</a></li>
+<li class="toctree-l2"><a class="reference internal" href="local_customizations.html#create-an-extension">Create an extension</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Mettre à jour la base de données</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#create-a-new-upgrade-delta">Créer un delta de mise à jour</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#migrate-an-existing-database">Migrer une base de donnée existante</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#the-way-it-works">Fonctionnement</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../demo-guide/index.html">7. Projet démo et données</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">8. FAQ</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../glossary/index.html">9. Glossaire</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../releases/index.html">10. Releases</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../translation/index.html">11. Traduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../demo-guide/index.html">Projet démo et données</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../glossary/index.html">Glossaire</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../releases/index.html">Releases</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../translation/index.html">Traduction</a></li>
 </ul>
 
         </div>
@@ -82,8 +82,8 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
-          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">6. </span>Guide du développeur</a></li>
-      <li class="breadcrumb-item active"><span class="section-number">6.4. </span>Mettre à jour la base de données</li>
+          <li class="breadcrumb-item"><a href="index.html">Guide du développeur</a></li>
+      <li class="breadcrumb-item active">Mettre à jour la base de données</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/developer-guide/upgrade.rst.txt" rel="nofollow"> Afficher la source de la page</a>
       </li>
@@ -94,9 +94,9 @@
            <div itemprop="articleBody">
              
   <section id="upgrade-database">
-<h1><span class="section-number">6.4. </span>Mettre à jour la base de données<a class="headerlink" href="#upgrade-database" title="Lien vers cette rubrique"></a></h1>
+<h1>Mettre à jour la base de données<a class="headerlink" href="#upgrade-database" title="Lien vers cette rubrique"></a></h1>
 <section id="create-a-new-upgrade-delta">
-<h2><span class="section-number">6.4.1. </span>Créer un delta de mise à jour<a class="headerlink" href="#create-a-new-upgrade-delta" title="Lien vers cette rubrique"></a></h2>
+<h2>Créer un delta de mise à jour<a class="headerlink" href="#create-a-new-upgrade-delta" title="Lien vers cette rubrique"></a></h2>
 <ul class="simple">
 <li><p>Premièrement créer une nouvelle branche pour votre modification du modèle</p></li>
 <li><p>Modifier le code SQL de création selon le besoin</p></li>
@@ -110,7 +110,7 @@
 </div>
 </section>
 <section id="migrate-an-existing-database">
-<h2><span class="section-number">6.4.2. </span>Migrer une base de donnée existante<a class="headerlink" href="#migrate-an-existing-database" title="Lien vers cette rubrique"></a></h2>
+<h2>Migrer une base de donnée existante<a class="headerlink" href="#migrate-an-existing-database" title="Lien vers cette rubrique"></a></h2>
 <p>Si vous utilisez une ancienne version du modèle de donnée QWAT, vous pouvez le mettre à jour en suivant les instructions ci-dessous :</p>
 <div class="admonition warning">
 <p class="admonition-title">Avertissement</p>
@@ -133,7 +133,7 @@
 </div>
 </section>
 <section id="the-way-it-works">
-<h2><span class="section-number">6.4.3. </span>Fonctionnement<a class="headerlink" href="#the-way-it-works" title="Lien vers cette rubrique"></a></h2>
+<h2>Fonctionnement<a class="headerlink" href="#the-way-it-works" title="Lien vers cette rubrique"></a></h2>
 <p>Un tag est attribué pour une version x.0</p>
 <p>Dans <em>/update/delta/ directory</em> se trouvent les fichiers SQL qui contiennent les évolutions courantes (delta). Si on exécute <em>init_qwat.sh</em> dans le dossier git courant, la base de donnée générées correspond à la même base de données que si <em>init_qwat.sh</em> en version x.0 est exécuté.</p>
 <p>Pour un utilisateur, le processus de migration consiste en :</p>
@@ -167,8 +167,8 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Pied de page">
-        <a href="local_customizations.html" class="btn btn-neutral float-left" title="6.2. Personnaliser le modèle de données local" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Précédent</a>
-        <a href="../demo-guide/index.html" class="btn btn-neutral float-right" title="7. Projet démo et données" accesskey="n" rel="next">Suivant <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="local_customizations.html" class="btn btn-neutral float-left" title="Personnaliser le modèle de données local" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Précédent</a>
+        <a href="../demo-guide/index.html" class="btn btn-neutral float-right" title="Projet démo et données" accesskey="n" rel="next">Suivant <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>6.2. Přizpůsobte místní modely DB &mdash; Dokumentace pro QWAT 1.0</title>
+  <title>Přizpůsobte místní modely DB &mdash; Dokumentace pro QWAT 1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
 
@@ -20,8 +20,8 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Rejstřík" href="../genindex.html" />
     <link rel="search" title="Vyhledávání" href="../search.html" />
-    <link rel="next" title="6.4. Upgrade databáze" href="upgrade.html" />
-    <link rel="prev" title="6.1. Přehled vývoje QWAT" href="qwat_dev.html" /> 
+    <link rel="next" title="Upgrade databáze" href="upgrade.html" />
+    <link rel="prev" title="Přehled vývoje QWAT" href="qwat_dev.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -44,28 +44,28 @@
 </div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="../features-guide/index.html">1. QWAT / TEKSI modul pitné vody</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../installation-guide/index.html">2. Instalační příručka QWAT</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../user-guide/index.html">3. Uživatelská příručka QWAT</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../admin-guide/index.html">4. Průvodce správce</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/index.html">5. Příručka přispěvatele</a></li>
-<li class="toctree-l1 current"><a class="reference internal" href="index.html">6. Příručka pro vývojáře</a><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="qwat_dev.html">6.1. Přehled vývoje QWAT</a></li>
-<li class="toctree-l2 current"><a class="current reference internal" href="#">6.2. Přizpůsobte místní modely DB</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#customizing-the-data-model">6.2.1. Přizpůsobení datového modelu</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#adding-a-field">6.2.2. Přidání pole</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#adding-a-table">6.2.3. Přidání tabulky</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../features-guide/index.html">QWAT / TEKSI modul pitné vody</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation-guide/index.html">Instalační příručka QWAT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../user-guide/index.html">Uživatelská příručka QWAT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../admin-guide/index.html">Průvodce správce</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/index.html">Příručka přispěvatele</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Příručka pro vývojáře</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="qwat_dev.html">Přehled vývoje QWAT</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Přizpůsobte místní modely DB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#customizing-the-data-model">Přizpůsobení datového modelu</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#adding-a-field">Přidání pole</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#adding-a-table">Přidání tabulky</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="#create-an-extension">6.3. Vytvořte rozšíření</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrade.html">6.4. Upgrade databáze</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#create-an-extension">Vytvořte rozšíření</a></li>
+<li class="toctree-l2"><a class="reference internal" href="upgrade.html">Upgrade databáze</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../demo-guide/index.html">7. Ukázková data a projekt</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">8. Časté otázky</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../glossary/index.html">9. Slovník</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../releases/index.html">10. Releases</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../translation/index.html">11. Překlad</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../demo-guide/index.html">Ukázková data a projekt</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">Časté otázky</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../glossary/index.html">Slovník</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../releases/index.html">Releases</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../translation/index.html">Překlad</a></li>
 </ul>
 
         </div>
@@ -82,8 +82,8 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
-          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">6. </span>Příručka pro vývojáře</a></li>
-      <li class="breadcrumb-item active"><span class="section-number">6.2. </span>Přizpůsobte místní modely DB</li>
+          <li class="breadcrumb-item"><a href="index.html">Příručka pro vývojáře</a></li>
+      <li class="breadcrumb-item active">Přizpůsobte místní modely DB</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/developer-guide/local_customizations.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -94,7 +94,7 @@
            <div itemprop="articleBody">
              
   <section id="customize-local-db-models">
-<h1><span class="section-number">6.2. </span>Přizpůsobte místní modely DB<a class="headerlink" href="#customize-local-db-models" title="Link to this heading"></a></h1>
+<h1>Přizpůsobte místní modely DB<a class="headerlink" href="#customize-local-db-models" title="Link to this heading"></a></h1>
 <p>Od QWAT 1.3.2 byl proces přizpůsobení a rozšíření formalizován.</p>
 <p>Rozšíření <strong>je přizpůsobení základního datového modelu</strong>, které je součástí vyhrazeného úložiště. Lze jej kdykoli aktivovat pomocí vlastního inicializačního skriptu. Rozšíření může následovat životní cyklus modelu základních dat, což znamená, že oprava nebo zlepšení rozšíření jádra bude vyžadovat aktualizaci QWAT, ale může mít svůj vlastní životní cyklus. V současné době je jediným rozšířením <a class="reference external" href="https://github.com/qwat/extension_sire">exportní rozšíření SIRE</a>. Všimněte si, že rozšiřuje seznamy hodnot a právě teď je upraveno jádro qwat.</p>
 <p>** Místní přizpůsobení ** se bude řídit přesně stejnými pravidly vývoje jako rozšíření, kromě toho, že musí být uloženo v samostatném úložišti, kromě základních adresářů QWAT. lokální přizpůsobení musí být nejprve inicializováno ručně a poté použito v procesu migrace QWAT pomocí specifické volby upgrade_db.sh pro přidání dalších adresářů.</p>
@@ -111,7 +111,7 @@
 </ul>
 <p>A full example is provided in the <a class="reference external" href="https://github.com/qwat/qwat-data-model/tree/main/.build/customizations/sigip">.build/customizations/sigip</a> folder or the <a class="reference external" href="https://github.com/qwat/extension_sire">SIRE extension</a>.</p>
 <section id="customizing-the-data-model">
-<h2><span class="section-number">6.2.1. </span>Přizpůsobení datového modelu<a class="headerlink" href="#customizing-the-data-model" title="Link to this heading"></a></h2>
+<h2>Přizpůsobení datového modelu<a class="headerlink" href="#customizing-the-data-model" title="Link to this heading"></a></h2>
 <p>Tato část se týká modifikace datového modelu pro přidání konkrétních objektů, nahoře na jádrovém datovém modelu QWAT. Přestože existuje plná svoboda při používání funkcí PostGIS a PostgreSQL, zde jsou konvence a osvědčené postupy pro projekt QWAT.</p>
 <p>Povolené úpravy pro QWAT jsou:</p>
 <ul class="simple">
@@ -121,7 +121,7 @@
 <p>Není dovolena žádná změna základního datového modelu (názvy polí, typy, omezení …), nebo byste měli <a class="reference external" href="../contributor-guide/index.html#data-model-changes">požádat o centrální úpravu datového modelu QWAT</a>.</p>
 </section>
 <section id="adding-a-field">
-<h2><span class="section-number">6.2.2. </span>Přidání pole<a class="headerlink" href="#adding-a-field" title="Link to this heading"></a></h2>
+<h2>Přidání pole<a class="headerlink" href="#adding-a-field" title="Link to this heading"></a></h2>
 <p>Pokud chcete přidat pole do jedné z tabulek základních datových modelů, postupujte takto</p>
 <ul class="simple">
 <li><p>Uložte všechny modifikace jako samostatné skripty SQL. NIKDY neupravujte přímo strukturu vaší databáze.</p></li>
@@ -145,7 +145,7 @@
 </div>
 </section>
 <section id="adding-a-table">
-<h2><span class="section-number">6.2.3. </span>Přidání tabulky<a class="headerlink" href="#adding-a-table" title="Link to this heading"></a></h2>
+<h2>Přidání tabulky<a class="headerlink" href="#adding-a-table" title="Link to this heading"></a></h2>
 <p>Vlastní tabulky pasují na konkrétní schémata s předponou <cite>usr_</cite> . Pokud chcete mít další vlastní tabulky, měli byste se nejprve ujistit, že takové vlastní schéma existuje.</p>
 <p>Pokud chcete přidat tabulku, postupujte takto</p>
 <ul class="simple">
@@ -180,7 +180,7 @@
 </section>
 </section>
 <section id="create-an-extension">
-<h1><span class="section-number">6.3. </span>Vytvořte rozšíření<a class="headerlink" href="#create-an-extension" title="Link to this heading"></a></h1>
+<h1>Vytvořte rozšíření<a class="headerlink" href="#create-an-extension" title="Link to this heading"></a></h1>
 <p>Rozšíření mají vyhrazená úložiště jako SIRE Extension. Chcete-li vytvořit rozšíření, musíte vytvořit nové úložiště z <a class="reference external" href="https://github.com/qwat/extension_template">template</a> a pak postupujte podle pokynů.</p>
 </section>
 
@@ -188,8 +188,8 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="qwat_dev.html" class="btn btn-neutral float-left" title="6.1. Přehled vývoje QWAT" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="upgrade.html" class="btn btn-neutral float-right" title="6.4. Upgrade databáze" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="qwat_dev.html" class="btn btn-neutral float-left" title="Přehled vývoje QWAT" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="upgrade.html" class="btn btn-neutral float-right" title="Upgrade databáze" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

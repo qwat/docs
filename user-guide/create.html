@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3.2. Object creation in QWAT &mdash; QWAT 1.0 documentation</title>
+  <title>Object creation in QWAT &mdash; QWAT 1.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
 
@@ -19,8 +19,8 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="3.3. Règles de base pour la mise à jour sur QWAT" href="update.html" />
-    <link rel="prev" title="3.1. Structuration du réseau d’Eau Potable sur QWAT" href="qwat_struct.html" /> 
+    <link rel="next" title="Règles de base pour la mise à jour sur QWAT" href="update.html" />
+    <link rel="prev" title="Structuration du réseau d’Eau Potable sur QWAT" href="qwat_struct.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -43,47 +43,47 @@
 </div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="../features-guide/index.html">1. QWAT / TEKSI drinking water module</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../installation-guide/index.html">2. QWAT Installation Guide</a></li>
-<li class="toctree-l1 current"><a class="reference internal" href="index.html">3. QWAT User Guide</a><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="qwat_struct.html">3.1. Structuration du réseau d’Eau Potable sur QWAT</a></li>
-<li class="toctree-l2 current"><a class="current reference internal" href="#">3.2. Object creation in QWAT</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#import-of-survey-points">3.2.1. Import of survey points</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#construction-points-creation">3.2.2. Construction points creation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-conduites">3.2.3. Création des conduites</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#separation-dune-conduite-en-deux-conduites">3.2.4. Séparation d’une conduite en deux conduites</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-differentes-pieces-dinstallation">3.2.5. Création des différentes pièces d’installation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-points-dintroduction">3.2.6. Création des points d’introduction</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-vannes">3.2.7. Création des vannes</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-bornes-hydrantes">3.2.8. Création des bornes hydrantes</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-dun-manchon-de-reparation">3.2.9. Création d’un manchon de réparation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-douvrages-ainsi-que-de-tous-leurs-details">3.2.10. Création d’ouvrages ainsi que de tous leurs détails</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-de-louvrage-general">3.2.11. Création de l’ouvrage général</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-du-couvercle-de-louvrage">3.2.12. Création du couvercle de l’ouvrage</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-de-lemprise-de-louvrage">3.2.13. Création de l’emprise de l’ouvrage</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-details-de-louvrage">3.2.14. Création des détails de l’ouvrage</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-points-de-telegestion">3.2.15. Création des points de télégestion</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-cables-de-telegestion">3.2.16. Création des câbles de télégestion</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#creation-des-tubes-de-protection">3.2.17. Création des tubes de protection</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../features-guide/index.html">QWAT / TEKSI drinking water module</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation-guide/index.html">QWAT Installation Guide</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">QWAT User Guide</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="qwat_struct.html">Structuration du réseau d’Eau Potable sur QWAT</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Object creation in QWAT</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#import-of-survey-points">Import of survey points</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#construction-points-creation">Construction points creation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-conduites">Création des conduites</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#separation-dune-conduite-en-deux-conduites">Séparation d’une conduite en deux conduites</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-differentes-pieces-dinstallation">Création des différentes pièces d’installation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-points-dintroduction">Création des points d’introduction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-vannes">Création des vannes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-bornes-hydrantes">Création des bornes hydrantes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-dun-manchon-de-reparation">Création d’un manchon de réparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-douvrages-ainsi-que-de-tous-leurs-details">Création d’ouvrages ainsi que de tous leurs détails</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-de-louvrage-general">Création de l’ouvrage général</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-du-couvercle-de-louvrage">Création du couvercle de l’ouvrage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-de-lemprise-de-louvrage">Création de l’emprise de l’ouvrage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-details-de-louvrage">Création des détails de l’ouvrage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-points-de-telegestion">Création des points de télégestion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-cables-de-telegestion">Création des câbles de télégestion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#creation-des-tubes-de-protection">Création des tubes de protection</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="update.html">3.3. Règles de base pour la mise à jour sur QWAT</a></li>
-<li class="toctree-l2"><a class="reference internal" href="delete.html">3.4. Suppression d’objets dans QWAT</a></li>
-<li class="toctree-l2"><a class="reference internal" href="link.html">3.5. Liaisons des différents objets dans QWAT</a></li>
-<li class="toctree-l2"><a class="reference internal" href="print.html">3.6. Impression dans QWAT</a></li>
-<li class="toctree-l2"><a class="reference internal" href="elevation.html">3.7. Elevation</a></li>
-<li class="toctree-l2"><a class="reference internal" href="history.html">3.8. History viewer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="network_intervention_simulation.html">3.9. Simulation d’intervention sur le réseau</a></li>
+<li class="toctree-l2"><a class="reference internal" href="update.html">Règles de base pour la mise à jour sur QWAT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="delete.html">Suppression d’objets dans QWAT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="link.html">Liaisons des différents objets dans QWAT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="print.html">Impression dans QWAT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="elevation.html">Elevation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="history.html">History viewer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="network_intervention_simulation.html">Simulation d’intervention sur le réseau</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../admin-guide/index.html">4. Admin Guide</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/index.html">5. Contributor’s guide</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer-guide/index.html">6. Developer’s guide</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../demo-guide/index.html">7. Demo data and project</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">8. FAQ</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../glossary/index.html">9. Glossary</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../releases/index.html">10. Releases</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../translation/index.html">11. Translation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../admin-guide/index.html">Admin Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/index.html">Contributor’s guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../developer-guide/index.html">Developer’s guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../demo-guide/index.html">Demo data and project</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../glossary/index.html">Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../releases/index.html">Releases</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../translation/index.html">Translation</a></li>
 </ul>
 
         </div>
@@ -100,8 +100,8 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
-          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">3. </span>QWAT User Guide</a></li>
-      <li class="breadcrumb-item active"><span class="section-number">3.2. </span>Object creation in QWAT</li>
+          <li class="breadcrumb-item"><a href="index.html">QWAT User Guide</a></li>
+      <li class="breadcrumb-item active">Object creation in QWAT</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/user-guide/create.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -112,13 +112,13 @@
            <div itemprop="articleBody">
              
   <section id="object-creation-in-qwat">
-<h1><span class="section-number">3.2. </span>Object creation in QWAT<a class="headerlink" href="#object-creation-in-qwat" title="Link to this heading"></a></h1>
+<h1>Object creation in QWAT<a class="headerlink" href="#object-creation-in-qwat" title="Link to this heading"></a></h1>
 <p>This guide is intended to summarize feature creation according to QWAT fonctionnalities in QGIS.</p>
 <p>It is not a substitute of the QGIS <a class="reference external" href="https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html">documentation</a>.
 The user is free to use drawing plugin tools to enhance his toolbox. However many of theses have been integrated in QGIS so be
 sure to check QGIS documentation first.</p>
 <section id="import-of-survey-points">
-<h2><span class="section-number">3.2.1. </span>Import of survey points<a class="headerlink" href="#import-of-survey-points" title="Link to this heading"></a></h2>
+<h2>Import of survey points<a class="headerlink" href="#import-of-survey-points" title="Link to this heading"></a></h2>
 <p>To be redefined according to Land Survey Codes Import</p>
 <p>Actual possible tool :</p>
 <p>You can use QGIS native import tool to import any points from almost any format.</p>
@@ -136,7 +136,7 @@ sure to check QGIS documentation first.</p>
 Vous devez maintenant remplir les attributs des différents points pour chaque couche en suivant la marche à suivre.</p>
 </section>
 <section id="construction-points-creation">
-<h2><span class="section-number">3.2.2. </span>Construction points creation<a class="headerlink" href="#construction-points-creation" title="Link to this heading"></a></h2>
+<h2>Construction points creation<a class="headerlink" href="#construction-points-creation" title="Link to this heading"></a></h2>
 <p>Pour créer de nouveaux points de construction il faut sélectionner la catégorie
 « points de construction » qui est une sous‐couche dans la couche « Côtes ».
 Il faut ensuite basculer en mode édition</p>
@@ -148,7 +148,7 @@ Le formulaire de l’objet s’ouvre, il n’y a aucun champ à remplir.
 (Vous pouvez mettre une remarque éventuellement)</p>
 </section>
 <section id="creation-des-conduites">
-<h2><span class="section-number">3.2.3. </span>Création des conduites<a class="headerlink" href="#creation-des-conduites" title="Link to this heading"></a></h2>
+<h2>Création des conduites<a class="headerlink" href="#creation-des-conduites" title="Link to this heading"></a></h2>
 <p>Pour créer de nouvelles conduites il faut sélectionner la catégorie « conduites »
 qui est une sous‐couche dans la couche « Réseau ». Nous devons ensuite basculer en mode édition</p>
 <img alt="../_images/icon_edit.png" src="../_images/icon_edit.png" />
@@ -205,7 +205,7 @@ une fois tous les points de passage créés.</p>
 </ul>
 </section>
 <section id="separation-dune-conduite-en-deux-conduites">
-<h2><span class="section-number">3.2.4. </span>Séparation d’une conduite en deux conduites<a class="headerlink" href="#separation-dune-conduite-en-deux-conduites" title="Link to this heading"></a></h2>
+<h2>Séparation d’une conduite en deux conduites<a class="headerlink" href="#separation-dune-conduite-en-deux-conduites" title="Link to this heading"></a></h2>
 <p>Lors d’une mise à jour, il arrive régulièrement que l’on doive couper une conduite existante
 pour se raccorder sur le nouveau point levé. Pour se faire, il faut utiliser l’outil « Séparer les entités »</p>
 <img alt="../_images/icon_cut_entity.png" src="../_images/icon_cut_entity.png" />
@@ -215,7 +215,7 @@ pour se raccorder sur le nouveau point levé. Pour se faire, il faut utiliser l�
 la nouvelle conduite reprend les même attributs, le numéro d’ID de la conduite est créé automatiquement.</p>
 </section>
 <section id="creation-des-differentes-pieces-dinstallation">
-<h2><span class="section-number">3.2.5. </span>Création des différentes pièces d’installation<a class="headerlink" href="#creation-des-differentes-pieces-dinstallation" title="Link to this heading"></a></h2>
+<h2>Création des différentes pièces d’installation<a class="headerlink" href="#creation-des-differentes-pieces-dinstallation" title="Link to this heading"></a></h2>
 <p>Pour créer de nouvelles pièces d’installation il faut sélectionner la catégorie
 « pièce d’installation » qui est une sous‐couche dans la couche « Nœuds ».
 Il faut ensuite basculer en mode édition.</p>
@@ -233,13 +233,13 @@ Le formulaire de l’objet s’ouvre, il faut remplir les champs suivants:</p>
 </ul>
 </section>
 <section id="creation-des-points-dintroduction">
-<h2><span class="section-number">3.2.6. </span>Création des points d’introduction<a class="headerlink" href="#creation-des-points-dintroduction" title="Link to this heading"></a></h2>
+<h2>Création des points d’introduction<a class="headerlink" href="#creation-des-points-dintroduction" title="Link to this heading"></a></h2>
 <p>Le point d’introduction se crée en créant une pièce d’installation ayant comme
 « Type » = « point d’introduction ». Une fois cela fait, un point d’introduction sera
 automatiquement crée dans la couche « Nœuds » lors de la génération des nœuds (voir les explications ci-dessous).</p>
 </section>
 <section id="creation-des-vannes">
-<h2><span class="section-number">3.2.7. </span>Création des vannes<a class="headerlink" href="#creation-des-vannes" title="Link to this heading"></a></h2>
+<h2>Création des vannes<a class="headerlink" href="#creation-des-vannes" title="Link to this heading"></a></h2>
 <p>Pour créer de nouvelles vannes il faut sélectionner la catégorie « vannes » qui est une
 sous‐couche dans la couche « Réseau ». Il faut ensuite basculer en mode édition</p>
 <img alt="../_images/icon_edit.png" src="../_images/icon_edit.png" />
@@ -279,7 +279,7 @@ Le formulaire de l’objet s’ouvre, il faut remplir les champs suivants:</p>
 </ul>
 </section>
 <section id="creation-des-bornes-hydrantes">
-<h2><span class="section-number">3.2.8. </span>Création des bornes hydrantes<a class="headerlink" href="#creation-des-bornes-hydrantes" title="Link to this heading"></a></h2>
+<h2>Création des bornes hydrantes<a class="headerlink" href="#creation-des-bornes-hydrantes" title="Link to this heading"></a></h2>
 <p>Pour créer de nouvelles bornes hydrantes il faut sélectionner la catégorie « hydrantes »
 qui est une sous‐couche dans la couche « Réseau ».</p>
 <p>Il faut ensuite basculer en mode édition</p>
@@ -323,7 +323,7 @@ Le formulaire de l’objet s’ouvre, il faut remplir les champs suivants:</p>
 </ul>
 </section>
 <section id="creation-dun-manchon-de-reparation">
-<h2><span class="section-number">3.2.9. </span>Création d’un manchon de réparation<a class="headerlink" href="#creation-dun-manchon-de-reparation" title="Link to this heading"></a></h2>
+<h2>Création d’un manchon de réparation<a class="headerlink" href="#creation-dun-manchon-de-reparation" title="Link to this heading"></a></h2>
 <p>Pour créer un nouveau manchon de réparation il faut sélectionner la catégorie « fuites »
 qui est une sous‐couche dans la couche « Réseau ».
 Il faut ensuite basculer en mode édition</p>
@@ -396,7 +396,7 @@ Le formulaire de l’objet s’ouvre, il faut remplir les champs suivants:</p>
 la conduite une fois le manchon crée.</p>
 </section>
 <section id="creation-douvrages-ainsi-que-de-tous-leurs-details">
-<h2><span class="section-number">3.2.10. </span>Création d’ouvrages ainsi que de tous leurs détails<a class="headerlink" href="#creation-douvrages-ainsi-que-de-tous-leurs-details" title="Link to this heading"></a></h2>
+<h2>Création d’ouvrages ainsi que de tous leurs détails<a class="headerlink" href="#creation-douvrages-ainsi-que-de-tous-leurs-details" title="Link to this heading"></a></h2>
 <p>Les ouvrages et leurs détails sont contenus dans plusieurs couches:</p>
 <blockquote>
 <div><ul class="simple">
@@ -408,7 +408,7 @@ la conduite une fois le manchon crée.</p>
 </div></blockquote>
 </section>
 <section id="creation-de-louvrage-general">
-<h2><span class="section-number">3.2.11. </span>Création de l’ouvrage général<a class="headerlink" href="#creation-de-louvrage-general" title="Link to this heading"></a></h2>
+<h2>Création de l’ouvrage général<a class="headerlink" href="#creation-de-louvrage-general" title="Link to this heading"></a></h2>
 <p>Pour créer le point d’ouvrage, il faut sélectionner la catégorie « ouvrage général »
 qui est une sous‐couche dans la couche « ouvrages ».
 Il faut ensuite basculer en mode édition</p>
@@ -426,7 +426,7 @@ Le formulaire de l’objet s’ouvre, il faut remplir les champs suivants:</p>
 </ul>
 </section>
 <section id="creation-du-couvercle-de-louvrage">
-<h2><span class="section-number">3.2.12. </span>Création du couvercle de l’ouvrage<a class="headerlink" href="#creation-du-couvercle-de-louvrage" title="Link to this heading"></a></h2>
+<h2>Création du couvercle de l’ouvrage<a class="headerlink" href="#creation-du-couvercle-de-louvrage" title="Link to this heading"></a></h2>
 <p>Pour créer le couvercle de l’ouvrage, il faut sélectionner la catégorie « couvercles »
 qui est une sous‐couche dans la couche « ouvrages ».
 Il faut ensuite basculer en mode édition</p>
@@ -454,7 +454,7 @@ Le champ a du se remplir avec le nom de l’ouvrage.</p>
 </ul>
 </section>
 <section id="creation-de-lemprise-de-louvrage">
-<h2><span class="section-number">3.2.13. </span>Création de l’emprise de l’ouvrage<a class="headerlink" href="#creation-de-lemprise-de-louvrage" title="Link to this heading"></a></h2>
+<h2>Création de l’emprise de l’ouvrage<a class="headerlink" href="#creation-de-lemprise-de-louvrage" title="Link to this heading"></a></h2>
 <p>Pour créer l’emprise de l’ouvrage, il faut sélectionner la catégorie « ouvrage – polygones »
 qui est une sous‐couche dans la couche « ouvrages ».
 Il faut ensuite basculer en mode édition</p>
@@ -470,7 +470,7 @@ Le formulaire s’ouvre, il faut remplir les champs suivants:</p>
 </ul>
 </section>
 <section id="creation-des-details-de-louvrage">
-<h2><span class="section-number">3.2.14. </span>Création des détails de l’ouvrage<a class="headerlink" href="#creation-des-details-de-louvrage" title="Link to this heading"></a></h2>
+<h2>Création des détails de l’ouvrage<a class="headerlink" href="#creation-des-details-de-louvrage" title="Link to this heading"></a></h2>
 <p>Pour créer les détails de l’ouvrage, il faut sélectionner la catégorie du détail voulu qui est une sous‐couche dans la couche « détail ».
 Il faut ensuite basculer en mode édition</p>
 <img alt="../_images/icon_edit.png" src="../_images/icon_edit.png" />
@@ -481,7 +481,7 @@ Le formulaire de l’objet s’ouvre, il faut remplir les attributs selon
 le type de détail que l’on a créé (réservoirs, sources etc..).</p>
 </section>
 <section id="creation-des-points-de-telegestion">
-<h2><span class="section-number">3.2.15. </span>Création des points de télégestion<a class="headerlink" href="#creation-des-points-de-telegestion" title="Link to this heading"></a></h2>
+<h2>Création des points de télégestion<a class="headerlink" href="#creation-des-points-de-telegestion" title="Link to this heading"></a></h2>
 <p>Pour créer de nouveaux points de télégestion (chambres, epissures, etc.), il faut sélectionner la couche « Points de télégestion »
 qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition</p>
 <img alt="../_images/icon_edit.png" src="../_images/icon_edit.png" />
@@ -508,7 +508,7 @@ qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode
 </ul>
 </section>
 <section id="creation-des-cables-de-telegestion">
-<h2><span class="section-number">3.2.16. </span>Création des câbles de télégestion<a class="headerlink" href="#creation-des-cables-de-telegestion" title="Link to this heading"></a></h2>
+<h2>Création des câbles de télégestion<a class="headerlink" href="#creation-des-cables-de-telegestion" title="Link to this heading"></a></h2>
 <p>Pour créer de nouveaux câbles de télégestion, il faut sélectionner la couche « Câbles de télégestion »
 qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition</p>
 <img alt="../_images/icon_edit.png" src="../_images/icon_edit.png" />
@@ -536,7 +536,7 @@ une fois tous les points de passages créés.</p>
 </ul>
 </section>
 <section id="creation-des-tubes-de-protection">
-<h2><span class="section-number">3.2.17. </span>Création des tubes de protection<a class="headerlink" href="#creation-des-tubes-de-protection" title="Link to this heading"></a></h2>
+<h2>Création des tubes de protection<a class="headerlink" href="#creation-des-tubes-de-protection" title="Link to this heading"></a></h2>
 <p>Les tubes de protection peuvent être saisis autant pour les protection de câbles de communication que pour les conduites d’eau potable.</p>
 <p>Pour créer de nouveaux tubes de protection, il faut sélectionner la couche « Tubes de protection »
 qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition</p>
@@ -569,8 +569,8 @@ une fois tous les points de passages créés.</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="qwat_struct.html" class="btn btn-neutral float-left" title="3.1. Structuration du réseau d’Eau Potable sur QWAT" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="update.html" class="btn btn-neutral float-right" title="3.3. Règles de base pour la mise à jour sur QWAT" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="qwat_struct.html" class="btn btn-neutral float-left" title="Structuration du réseau d’Eau Potable sur QWAT" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="update.html" class="btn btn-neutral float-right" title="Règles de base pour la mise à jour sur QWAT" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
