@@ -19,7 +19,6 @@ Contents
 
 .. toctree::
    :maxdepth: 2
-   :numbered:
 
    features-guide/index
    installation-guide/index
